@@ -194,3 +194,32 @@ The project is organized into several modules, each with a specific responsibili
   * `plot_results.py`: A standalone utility for visualizing the results after a run is complete.
 
 This modular structure makes the code easier to understand, maintain, and extend.
+
+
+## Citation
+
+If you use DISCOVER in your work, please cite:
+
+M. Sotoudeh, U. Gajera and A. Groß, *From Data to Design: Physics-Informed Symbolic Regression Reveals Ionic Mobility Descriptors in Batteries*, Adv. Sci. e79179 (2026). [doi:10.1002/advs.79179](https://doi.org/10.1002/advs.79179)
+
+U. Gajera, M. Sotoudeh, K. Sarkar and A. Groß, *DISCOVER: A Physics-Informed, GPU-Accelerated Symbolic Regression Framework*, arXiv:2602.06986 (2026). [doi:10.48550/arXiv.2602.06986](https://doi.org/10.48550/arXiv.2602.06986)
+
+```bibtex
+@article{Sotoudeh2026,
+  author  = {Sotoudeh, Mohsen and Gajera, Udaykumar and Gro{\ss}, Axel},
+  title   = {From Data to Design: Physics-Informed Symbolic Regression Reveals Ionic Mobility Descriptors in Batteries},
+  journal = {Advanced Science},
+  pages   = {e79179},
+  year    = {2026},
+  doi     = {10.1002/advs.79179}
+}
+
+@misc{Gajera2026,
+  author        = {Gajera, Udaykumar and Sotoudeh, Mohsen and Sarkar, Kanchan and Gro{\ss}, Axel},
+  title         = {{DISCOVER}: A Physics-Informed, GPU-Accelerated Symbolic Regression Framework},
+  year          = {2026},
+  eprint        = {2602.06986},
+  archivePrefix = {arXiv},
+  doi           = {10.48550/arXiv.2602.06986}
+}
+```

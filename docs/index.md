@@ -40,5 +40,6 @@ This implementation is designed for **ease of use, extensibility, and performanc
 - **Would you like to learn fundamentals?**
   - Read the **[Fundamentals](./fundamentals.md)** to learn how to add new features and operators.
 
-- **If you find this article useful, please consider it citing**
-  - DOI:
+- **If you use DISCOVER, please cite**
+  - M. Sotoudeh, U. Gajera and A. Groß, *From Data to Design: Physics-Informed Symbolic Regression Reveals Ionic Mobility Descriptors in Batteries*, Adv. Sci. e79179 (2026). DOI: [10.1002/advs.79179](https://doi.org/10.1002/advs.79179)
+  - U. Gajera, M. Sotoudeh, K. Sarkar and A. Groß, *DISCOVER: A Physics-Informed, GPU-Accelerated Symbolic Regression Framework*, arXiv:2602.06986 (2026). DOI: [10.48550/arXiv.2602.06986](https://doi.org/10.48550/arXiv.2602.06986)
